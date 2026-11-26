@@ -19,6 +19,8 @@ Columbus MHI2 (MU1440) · 790 cluster (AID 10.25") · based on [omonob/MHI2-Carp
 
 <sub>Unofficial modification, not affiliated with omonob · Неофициальная модификация, не связана с omonob</sub>
 
+Telegram чат: https://t.me/carplayskodaa7
+
 </div>
 <img src="https://github.com/user-attachments/assets/bfc971da-6364-4492-add0-1de6b02e6a33" width="49%" alt="CarPlay map on the Škoda 790 cluster">
 <img src="https://github.com/user-attachments/assets/a4d54a4d-d126-49d1-b6a0-1c22eacb6564" width="49%" alt="CarPlay map on the Škoda 790 cluster">
